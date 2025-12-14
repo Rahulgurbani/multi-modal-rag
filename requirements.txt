@@ -1,0 +1,19 @@
+# UI
+streamlit
+
+# PDF parsing
+pymupdf
+pdfplumber
+
+# Images & OCR
+pillow
+pytesseract
+opencv-python
+
+# Data handling
+numpy
+pandas
+
+# Embeddings & Vector DB (for next steps)
+sentence-transformers
+faiss-cpu
